@@ -6,14 +6,14 @@ I have created digital watch with analog display by using Tiva C-series TM4C123G
 * Signal        (Nokia 5110) LaunchPad pin
 * Reset         (RST, pin 1) connected to PA7
 * SSI0Fss       (CE,  pin 2) connected to PA3
-// Data/Command  (DC,  pin 3) connected to PA6
-// SSI0Tx        (Din, pin 4) connected to PA5
-// SSI0Clk       (Clk, pin 5) connected to PA2
-// 3.3V          (Vcc, pin 6) power
-// back light    (BL,  pin 7) ground
-// Ground        (Gnd, pin 8) ground
+* Data/Command  (DC,  pin 3) connected to PA6
+* SSI0Tx        (Din, pin 4) connected to PA5
+* SSI0Clk       (Clk, pin 5) connected to PA2
+* 3.3V          (Vcc, pin 6) power
+* back light    (BL,  pin 7) ground
+* Ground        (Gnd, pin 8) ground
 
-// Push-button   (PB6) 
+* Push-button   (PB6) 
 
 On power-on, the LCD will show analog dial with Hour, minute and second hand which gives a feeling of normal analog watch. By pressing a push-button once, the digital display will be shown on LCD with (HH:MM:SS) format. ![](https://cloud.githubusercontent.com/assets/17572062/13461922/a976552c-e0aa-11e5-954a-d58678220737.png)
 

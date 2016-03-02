@@ -1,11 +1,11 @@
 Welcome to the TM4C123_Watch wiki!
 
 I have created digital watch with analog display by using Tiva C-series TM4C123GH6PM cortex-M4 microcontroller and Nokia 5110 LCD. It shows timing on analog dial as well as in digital format(HH:MM:SS). The display can be selected by user by pressing a button. Following are the pin-connection with LCD and push-button. 
-// Blue Nokia 5110
-// ---------------
-// Signal        (Nokia 5110) LaunchPad pin
-// Reset         (RST, pin 1) connected to PA7
-// SSI0Fss       (CE,  pin 2) connected to PA3
+* Blue Nokia 5110
+* ---------------
+* Signal        (Nokia 5110) LaunchPad pin
+* Reset         (RST, pin 1) connected to PA7
+* SSI0Fss       (CE,  pin 2) connected to PA3
 // Data/Command  (DC,  pin 3) connected to PA6
 // SSI0Tx        (Din, pin 4) connected to PA5
 // SSI0Clk       (Clk, pin 5) connected to PA2
